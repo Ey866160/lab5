@@ -1,0 +1,146 @@
+.card1
+{
+     position: absolute;
+  left: 100px;
+  top: 0px;
+  z-index: 5;
+}
+.card3
+{
+       position: absolute;
+  left: 160px;
+  top: 0px;
+  z-index: 1;
+
+}
+.container
+{
+    display: flex;
+    background-color: green;
+}
+
+.card4
+{
+     position: absolute;
+  left: 650px;
+  top: 0px;
+  z-index: 5;
+}
+.card6
+{
+       position: absolute;
+  left: 800px;
+  top: 0px;
+  z-index: 1;
+
+}
+
+.card7
+{
+     position: absolute;
+  left: 250px;
+  top: 0px;
+  z-index: 5;
+}
+.card9
+{
+       position: absolute;
+  left: 900px;
+  top: 0px;
+  z-index: 1;
+
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+ 
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #eee;
+}
+
+.home {
+  margin-top: 40px;
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+}
+
+/* السقف */
+.roof {
+  background: rgb(29, 59, 29);
+  border: 2px solid black;
+  width: 600px;
+  height: 40px;
+}
+
+/* الواجهة */
+.facade {
+  width: 550px;
+  background: bisque;
+  border: 2px solid black;
+  padding: 20px;
+  display: grid;
+  gap: 30px; /* المسافة بين الصفوف */
+}
+
+/* صف الشبابيك */
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-items: center;
+}
+
+/* الشباك */
+.win {
+  background: rgb(92, 207, 207);
+  border: 2px solid black;
+  height: 80px;
+  width: 100px;
+}
+
+/* الدور الأرضي */
+.door-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr; /* عمود - باب - عمود */
+  align-items: center;
+  gap: 20px;
+}
+
+/* الباب */
+.door {
+  background: #5daee0;
+  border: 2px solid black;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: black;
+  border-radius: 50%;
+}
+
+/* الأعمدة */
+.pillar {
+  background: #c9c1a3;
+  border: 2px solid black;
+  height: 100px;
+}
+
+/* القاعدة */
+.base {
+  background: rgb(29, 59, 29);
+  border: 2px solid black;
+  width: 650px;
+  height: 30px;
+}
